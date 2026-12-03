@@ -7,17 +7,17 @@ public class fullVocal {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Scanner input = new Scanner(System.in);
-		
+
 		System.out.println("Introduce una frase");
 		String cadena = input.nextLine().trim();
 		String patron = "aeiouáéíóúü";
 		boolean vocalEncontrada = true;
 		int indice = 0;
-		
+
 		while(indice < cadena.length() && vocalEncontrada) {
 			char car = cadena.charAt(indice);
-			String letra = String.valueOf(car); 
-			
+			String letra = String.valueOf(car);
+
 			if("a".equalsIgnoreCase(cadena) || "á".equalsIgnoreCase(cadena)) {
 				vocalEncontrada = true;
 				cadena = cadena.replace("a", "");
@@ -25,7 +25,7 @@ public class fullVocal {
 			} else {
 				vocalEncontrada = false;
 			}
-			
+
 			if("e".equalsIgnoreCase(cadena) || "é".equalsIgnoreCase(cadena)) {
 				vocalEncontrada = true;
 				cadena = cadena.replace("e", "");
@@ -33,7 +33,7 @@ public class fullVocal {
 			} else {
 				vocalEncontrada = false;
 			}
-			
+
 			if("i".equalsIgnoreCase(cadena) || "í".equalsIgnoreCase(cadena)) {
 				vocalEncontrada = true;
 				cadena = cadena.replace("i", "");
@@ -41,7 +41,7 @@ public class fullVocal {
 			} else {
 				vocalEncontrada = false;
 			}
-			
+
 			if("o".equalsIgnoreCase(cadena) || "ó".equalsIgnoreCase(cadena)) {
 				vocalEncontrada = true;
 				cadena = cadena.replace("o", "");
@@ -49,7 +49,7 @@ public class fullVocal {
 			} else {
 				vocalEncontrada = false;
 			}
-			
+
 			if("u".equalsIgnoreCase(cadena) || "ú".equalsIgnoreCase(cadena) || "ü".equalsIgnoreCase(cadena)) {
 				vocalEncontrada = true;
 				cadena = cadena.replace("u", "");
@@ -58,17 +58,17 @@ public class fullVocal {
 			} else {
 				vocalEncontrada = false;
 			}
-			
+
 			indice++;
 		}
-		
+
 			if(vocalEncontrada) {
 				System.out.println("La cadena Si es fullVocal");
 			} else {
 				System.out.println("La cadena No es fullVocal");
-				
+
 			}
-		
+
 	}
 
 }

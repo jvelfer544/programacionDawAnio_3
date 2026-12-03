@@ -2,7 +2,7 @@ package anio_3.unidad_3;
 
 import java.util.Scanner;
 
-import org.apache.commons.lang3.StringUtils;
+import com.sun.tools.javac.util.StringUtils;
 
 public class tarea2PracticaEjer1b {
 
@@ -11,12 +11,12 @@ public class tarea2PracticaEjer1b {
 
 		System.out.println("Introduce tú Email: ");
 		String email = scan.nextLine();
-		
+
 		String regex = "^[\\w.-]{4,}@[a-zA-Z\\d]+\\.[a-zA-Z]{2,6}$";
 		System.out.println(regex);
 		if (email.isBlank() || !email.matches(regex)) {
 			System.out.println("Email no válido");
-			
+
 		} else {
 			// Devuelve el texto que hay antes de la @
 			String sinFinalEmail = StringUtils.substringBefore(email, "@");
@@ -39,7 +39,7 @@ public class tarea2PracticaEjer1b {
 
 				}
 			}
-			
+
 			emailCifrado += finalEmail;
 			System.out.println(emailCifrado);
 		}

@@ -14,18 +14,18 @@ De la siguiente forma: 100, 99, 97, 96, 95, 93, 92, 91, 89, 88, 87, 85, 84, 83, 
 		int num = 100;
 		int contadorImpares = 0;
 		System.out.print(100);
-		
+
 		for (int i = 99; i > 0; i--) {
 			if (i %2 != 0 && contadorImpares < 2) {
 				System.out.print(", " + i);
 				contadorImpares++;
-				
+
 			} else if (i %2 == 0 && contadorImpares >= 2) {
 				System.out.print(", " + i);
 				contadorImpares = 0;
-				
+
 			}
 		}
-		
+
 	}
 }

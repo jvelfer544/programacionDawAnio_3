@@ -26,7 +26,7 @@ public class EsAnagrama {
 		}
 
 		int indice = 0;
-		
+
 			while (indice < cadena1SinEspacios.length() && esAnagrama) {
 
 				char car1 = cadena1SinEspacios.charAt(indice);
@@ -51,7 +51,7 @@ public class EsAnagrama {
 
 				indice++;
 			}
-		
+
 		if (esAnagrama) {
 			System.out.printf("La cadena %s y %s Si es Anagrama", cadena1, cadena2);
 		} else {

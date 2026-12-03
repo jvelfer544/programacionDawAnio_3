@@ -9,15 +9,15 @@ public class ejer10_numeroUltimaCifra {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Scanner input = new Scanner (System.in);
-		
+
 			System.out.println("Introduce un número: ");
 			int num = input.nextInt();
 			int ultimaCifra = num;
-			
+
 				ultimaCifra %= 10;
-			
+
 			System.out.println("La última cifra de " + num + " es: " + ultimaCifra);
-			
+
 			input.close();
 	}
 

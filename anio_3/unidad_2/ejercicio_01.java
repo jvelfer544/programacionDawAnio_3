@@ -11,31 +11,31 @@ public class ejercicio_01 {
  * El sueldo semanal que le corresponde es de 432 euros
  */
 	public static void main(String[] args) {
-		
+
 		Scanner input = new Scanner(System.in);
 		System.out.print("Por favor, introduce el número de horas trabajadas durante la semana: ");
 		float horas = input.nextFloat();
-		
+
 		float horasOrdinarias = 12;
 		float horasExtras = 16;
-		
+
 		float sueldo = 0;
-		
+
 		input.close();
-		
+
 		if(horas < 0) {
 			System.out.println("El número de horas introducida no es válida ");
-			
+
 		}else {
-			
+
 			if(horas > 0 && horas <= 40) {
 				sueldo = horasOrdinarias * horas;
-				
+
 				} else {
 					sueldo = horasOrdinarias * 40;
-					
-					sueldo += horasExtras * (horas - 40); 
-					
+
+					sueldo += horasExtras * (horas - 40);
+
 				}
 		}
 			System.out.println("El sueldo semana que le corresponde es de " + sueldo + " euros");

@@ -11,7 +11,7 @@ public class ejer2_tareaEntregable {
 		int numero = input.nextInt();
 
 		for (int i = 10; i >= 0; i--) {
-			
+
 			int resultado = numero * i;
 			System.out.println(numero + " x " + i + "= " + resultado);
 		}

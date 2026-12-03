@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class ejercicio1 {
 	/*
-	 * 
+	 *
 	 */
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
@@ -33,7 +33,7 @@ public class ejercicio1 {
 				if (num == 1) {
 					System.out.print("Introduce la nota: ");
 					lm = input.nextDouble();
-					
+
 
 					if (!(lm >= 0 && lm <= 10)) {
 						System.out.println("La nota introducida no es correcta");
@@ -69,29 +69,29 @@ public class ejercicio1 {
 
 		System.out.println("--------------------");
 
-			
+
 			lm1 = String.valueOf(lm);
 			if(lm1.equals("")) {
 				lm1 = "NOEV";
 			}
-			
+
 			prog1 = String.valueOf(prog);
 			if(prog1.equals("")) {
 				prog1 = "NOEV";
 			}
-			
+
 			bd1 = String.valueOf(bd);
 			if(bd1.equals("")) {
 				bd1 = "NOEV";
 			}
-			
-			
+
+
 			System.out.println("Calificaciones Daw");
 			System.out.println("Lenguaje de Marcas : " + lm1);
 			System.out.println("Programacion: " + prog);
 			System.out.println("Base de Datos: " + bd);
-		
-		
+
+
 	}
 
 }

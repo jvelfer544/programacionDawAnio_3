@@ -9,7 +9,7 @@ public class esHeterograma {
 		Scanner input = new Scanner(System.in);
 		System.out.print("Introduce una cadena: ");
 		String cadena = input.nextLine().trim().toLowerCase();
-		
+
 		boolean esHeterograma = true;
 		String cadenaDistinta = "";
 		int indice = 0;
@@ -21,10 +21,10 @@ public class esHeterograma {
 			String letra = String.valueOf(car);
 
 			if (letra.matches("[a-zñáéíóü]")) {
-				
+
 				if (cadenaDistinta.indexOf(letra) == -1) {
 					cadenaDistinta += letra;
-					
+
 				} else {
 					esHeterograma = false;
 

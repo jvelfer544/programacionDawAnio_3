@@ -36,15 +36,15 @@ public class ejer8_ordenaTresNumeros {
 			num1 = num3;
 			num3 = aux;
 		}
-		
+
 // Aseguramos que num2 >= num3;
-		
+
 		if(num2 < num3) {
 			int aux = num2;
 			num2 = num3;
 			num3 = aux;
 		}
-		
+
 		System.out.println(num1 + ", " + num2 + ", " + num3);
 
 //		SEGUNDA FORMA:

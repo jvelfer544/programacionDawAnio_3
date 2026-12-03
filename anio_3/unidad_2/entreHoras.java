@@ -9,7 +9,7 @@ public class entreHoras {
  */
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
-        
+
         System.out.print("Introduce la hora de inicio: ");
         int horaInicio = sc.nextInt();
         System.out.print("Introduce los minutos de inicio: ");
@@ -35,7 +35,7 @@ public class entreHoras {
                 horaDiferencia += minutosDiferencia;
             }
         }
-        
+
         sc.close();
     }
 }

@@ -18,7 +18,7 @@ public class tarifa_parking {
             System.out.println("Es gratis ");
 
         }else if(minutos > 30 && minutos <= 120) {
-            precio = ((float) (minutos - 30) * 0.05f);
+            precio = ((minutos - 30) * 0.05f);
 
         }else if(minutos > 120){
             precio = ((float) 4.50 + (minutos - 120) * 0.03f);
@@ -28,7 +28,7 @@ public class tarifa_parking {
             precio = 15.00f;
         }
             System.out.printf("El precio de los minutos euros es %.2f\n", precio);
-            
+
             input.close();
     }
 }

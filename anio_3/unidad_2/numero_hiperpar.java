@@ -14,24 +14,24 @@ public class numero_hiperpar {
 		long numOriginal = input.nextInt();
 		long num = numOriginal;
 		boolean esHyperpar = true;
-		
+
 		while(esHyperpar && num > 0) {
 			num %= 10;
 			int ultimaCifra = (int) num;
 			num /= 10;
-			
+
 			if(ultimaCifra %2 != 0) {
 				esHyperpar = false;
 			}
 		}
-		
+
 			if (esHyperpar) {
 				System.out.println("Es hyperpar");
-	
-			} else {				
+
+			} else {
 				System.out.println("No es hyperpar");
 			}
-			
+
 			input.close();
 	}
 

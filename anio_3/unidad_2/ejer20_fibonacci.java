@@ -12,10 +12,10 @@ introducir por teclado.
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Scanner input = new Scanner(System.in);
-		
+
 		System.out.println("Introduce el valor de n: ");
 		int n = input.nextInt();
-		
+
 		int a = 0;
 		int b = 1;
 		for (int i = 1; i <= n; i++) {
@@ -26,7 +26,7 @@ introducir por teclado.
 		    a = b;
 		    b = siguiente;
 		}
-		
+
 		input.close();
 	}
 

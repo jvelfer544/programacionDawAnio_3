@@ -31,7 +31,7 @@ Nota: respeta el formato del ejemplo.
 
 		System.out.printf("Tabla de multiplicar del %d (en orden inverso:)\n", numero);
 
-		for (int i = 10; i >= 0; i--) {	
+		for (int i = 10; i >= 0; i--) {
 			int resultado = numero * i;
 			System.out.printf("%d x %d = %d \n", numero, i, resultado);
 		}

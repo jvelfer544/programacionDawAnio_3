@@ -13,12 +13,12 @@ public class ejer03_calcularTiempoCaerObjeto {
 
 		System.out.print("Introduce la altura en la que quieres dejar caer el objeto: ");
 		double altura = input.nextFloat();
-		final double GRAVEDAD = 9.81; 
-		
+		final double GRAVEDAD = 9.81;
+
 		double tiempo = Math.sqrt(((2 * altura) / GRAVEDAD));
-		
+
 		System.out.printf("El tiempo que tarda en caer un objeto desde una altura %.2f es de %.2f segundos\n", altura, tiempo);
-		
+
 		input.close();
 	}
 }

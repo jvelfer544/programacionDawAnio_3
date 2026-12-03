@@ -35,12 +35,12 @@ public class ejer01_tareaEntregable {
 			if (destino == 2 && peso > 5) {
 				resto = peso - 5;
 				total = precioBaleares + (suplementoBaleares * resto);
-				
+
 			} else {
 				total = precioPeninsula;
-				
+
 			}
-			
+
 			System.out.println(total + "€");
 		}
 	}

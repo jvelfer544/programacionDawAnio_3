@@ -1,6 +1,7 @@
 package anio_3.unidad_3;
 import java.util.Scanner;
-import org.apache.commons.lang3.StringUtils;
+
+import com.sun.tools.javac.util.StringUtils;
 
 public class tarea2PracitaEjer2 {
 
@@ -8,12 +9,12 @@ public class tarea2PracitaEjer2 {
 		Scanner input = new Scanner(System.in);
 		System.out.println("Introduce una cadena: ");
 		String cadena = input.nextLine();
-		
+
 		String patron = ".,;:";
 		String cadenaNueva = "";
-		
+
 		// StringUtils.replaceChars()
-		cadenaNueva += StringUtils.replaceChars(cadena, patron, "");
+		cadenaNueva += org.apache.commons.lang3.StringUtils.replaceChars(cadena, patron, "");
 
 		if (cadena.isBlank()) {
 			System.out.println("La cadena está vacía");
@@ -26,8 +27,8 @@ public class tarea2PracitaEjer2 {
 			String palabraCorta = palabras[0];
 			String palabra = "";
 
-			for (int i = 0; i < palabras.length; i++) {
-				palabra = palabras[i];
+			for (String element : palabras) {
+				palabra = element;
 
 				if (palabra.length() < palabraCorta.length()) {
 					palabraCorta = palabra;
@@ -37,7 +38,7 @@ public class tarea2PracitaEjer2 {
 
 				}
 			}
-			
+
 		if (palabraCorta.length() == palabraLarga.length()) {
 			System.out.println("La palabra más corta y la palabra más larga son iguales");
 
@@ -50,14 +51,14 @@ public class tarea2PracitaEjer2 {
 		String palabraBuscar = input.nextLine();
 
 		// boolean palabraEncontrada = cadenaNueva.contains(palabraBuscar);
-		
+
 		// StringUtils.countMatches(String texto , StringSearcha palabra); devuelve el número
 		// de veces que aparece la palabra en la cadena.
 		int cantidad = StringUtils.countMatches(cadenaNueva,palabraBuscar);
 
 		// OPERADOR TERNARIO:
 		//String imprimir = palabraEncontrada ? "La palabra fue Encontrada" : "La palabra No esta en la cadena";
-	
+
 		System.out.printf("La palabra fue encontrada %s veces", cantidad);
 		}
 	}

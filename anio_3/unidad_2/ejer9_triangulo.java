@@ -13,12 +13,12 @@ public class ejer9_triangulo {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Scanner input = new Scanner(System.in);
-		
+
 		System.out.print("Introduce la longitud del triangulo: ");
 		int longitud = input.nextInt();
 
 		input.nextLine(); // Actúa como purga para tragar el 'Enter' sobrante
-		
+
 		System.out.print("Introduce una letra o el carácter *, +, € o $: ");
 		String caracter = input.nextLine();
 

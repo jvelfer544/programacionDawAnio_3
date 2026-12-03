@@ -24,16 +24,16 @@ public class ejer21_cuantosNegativosYcuantosPositivos {
 
 			if (numeros < 0) {
 				contadorNegativo++;
-				
+
 			} else if (numeros > 0) {
 				contadorPositivo++;
-			} 
+			}
 
 		} while (i <= 10);
 
 		System.out.println("Números positivos: " + contadorPositivo);
 		System.out.println("Números negativos: " + contadorNegativo);
-		
+
 		input.close();
 	}
 }

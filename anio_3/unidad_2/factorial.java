@@ -23,7 +23,7 @@ public class factorial {
             }
         }
         System.out.print(bisiesto);
-        
+
         input.close();
     }
 }

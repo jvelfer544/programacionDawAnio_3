@@ -8,21 +8,21 @@ public class ejer11_primeraCifra {
  */
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		
+
 		Scanner input = new Scanner (System.in);
 
 		System.out.print("Introduce un número de hasta 5 cifras: ");
 		int num = input.nextInt();
-		
+
 		int primeraCifra = num;
-		
+
 		while(primeraCifra >= 10) {
-			
+
 			primeraCifra /= 10;
 		}
-		
+
 		System.out.println(primeraCifra);
-		
+
 		input.close();
 	}
 

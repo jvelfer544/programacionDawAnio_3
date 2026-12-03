@@ -7,17 +7,17 @@ public class ejercicio_1 {
 	 * Crea una biblioteca de funciones para cadenas de texto que contenga las
 	 * siguientes funciones. Puedes usar métodos de la clase String y de la clase de
 	 * utilidades StringUtils de apache.
-	 * 
+	 *
 	 * d) invertirCadena: Este método debería invertir el orden de los caracteres en
 	 * una cadena, de modo que el primer carácter se convierta en el último y
 	 * viceversa.
-	 * 
+	 *
 	 * g) esAnagrama: Un anagrama es una palabra o frase formada reorganizando las
 	 * letras de otra. Este método debería verificar si dos cadenas son anagramas.
-	 * 
+	 *
 	 * j) reemplazarCaracter: Reemplazaría todas las ocurrencias de un carácter
 	 * específico por otro en la cadena.
-	 * 
+	 *
 	 * k) esNumero: Verificaría si una cadena representa un número. Esto podría
 	 * implicar comprobar si todos los caracteres en la cadena son dígitos.
 	 */
@@ -42,7 +42,7 @@ public class ejercicio_1 {
 //		}
 
 		// SEGUNDA FORMA:
-// Crea un objeto de la clase especial StringBuilder 
+// Crea un objeto de la clase especial StringBuilder
 		cadenaInvertida = new StringBuilder(cadena).reverse().toString();
 // .toString() usamos este comando final para volver a convertirlo en un texto normal (String) y poder guardarlo en tu variable.
 
@@ -139,23 +139,23 @@ public class ejercicio_1 {
 
 		boolean mayusculas = false;
 		boolean opcionValida = true;
-		 
+
 		if(tipo.equals("mayusculas") || tipo.equals("mayúsculas")) {
 			mayusculas = true;
-			
+
 		} else if (tipo.equals("minusculas") || tipo.equals("minúsculas")) {
 			mayusculas = false;
-			
+
 		} else {
 			System.out.println("El dato introducido no es el correcto");
 			opcionValida = false;
-			
+
 		}
 
 		if (opcionValida) {
 		 String resultado = mayusculas ? cadena.toUpperCase() : cadena.toLowerCase();
 		 System.out.println(resultado);
-		 
+
 		}
 
 		input.close();

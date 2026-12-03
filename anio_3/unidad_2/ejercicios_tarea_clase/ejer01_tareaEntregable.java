@@ -14,11 +14,11 @@ public class ejer01_tareaEntregable {
 	 * en cuenta las fracciones de kilogramo. -Baleares o Canarias: El precio base
 	 * es de 9,00 €. Si el paquete pesa más de 5 kg, el suplemento es de 2,50 € por
 	 * cada kilogramo total.
-	 * 
+	 *
 	 * Ejemplo 1: Introduzca el peso del paquete en kg: 3.5 Elija el destino (1:
 	 * Península, 2: Baleares/Canarias): 1 El coste total del envío es de 5.00
 	 * euros.
-	 * 
+	 *
 	 * Ejemplo 2: Introduzca el peso del paquete en kg: 8.2 Elija el destino (1:
 	 * Península, 2: Baleares/Canarias): 2 El coste total del envío es de 29.00
 	 * euros.

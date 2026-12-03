@@ -8,7 +8,7 @@ public class comprobador_año_bisiesto {
 
         System.out.print("Introduce un año para comprobar Si es o No bisiesto: ");
         int anio = input.nextInt();
-        
+
 
         boolean esBisiesto = false;
 

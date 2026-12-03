@@ -4,9 +4,9 @@ import java.util.Scanner;
 
 public class ejer3_tareaEntregable {
 /*
- * Realiza un programa que vaya pidiendo por teclado números enteros para calcular su suma total. 
- * La lectura de datos finalizará cuando el usuario introduzca un número negativo. El programa mostrará 
- * la cantidad de números válidos introducidos(sin contar el negativo ni los ceros) y la suma total 
+ * Realiza un programa que vaya pidiendo por teclado números enteros para calcular su suma total.
+ * La lectura de datos finalizará cuando el usuario introduzca un número negativo. El programa mostrará
+ * la cantidad de números válidos introducidos(sin contar el negativo ni los ceros) y la suma total
  * acumulada (sin incluir el número negativo que provocó el fin).
 
 Ejemplo 1:
@@ -35,7 +35,7 @@ Respeta el formato mostrado en los ejemplos.
 		int contador = 0;
 
 		do {
-			
+
 			System.out.print("Introduzca un número entero (número negativo para salir): ");
 			num = input.nextInt();
 
@@ -52,7 +52,7 @@ Respeta el formato mostrado en los ejemplos.
 
 		System.out.printf("Ha introducido %d número válidos.\n", contador);
 		System.out.println("La suma total acumulada es: " + suma);
-		
+
 		input.close();
 	}
 

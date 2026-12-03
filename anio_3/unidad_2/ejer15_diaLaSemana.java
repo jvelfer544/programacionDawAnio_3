@@ -4,11 +4,11 @@ import java.util.Scanner;
 public class ejer15_diaLaSemana {
 	public static void main(String[] args) {
 		Scanner input = new Scanner (System.in);
-		
+
 		System.out.println("Introduce un dia de la semana: ");
 		String diaSemana = input.nextLine();
 		String asignatura = "";
-		
+
 		switch(diaSemana){
 		case "lunes":
 			asignatura = "ingles profesional";
@@ -16,7 +16,7 @@ public class ejer15_diaLaSemana {
 		case "martes":
 			asignatura = "programacion";
 			break;
-		case "miércoles":	
+		case "miércoles":
 		case "miercoles":
 			asignatura = "optativa";
 			break;
@@ -30,10 +30,10 @@ public class ejer15_diaLaSemana {
 			System.out.println("El dia introducido no es válido");
 			break;
 		}
-		
+
 		System.out.println(asignatura);
-		
+
 		input.close();
-		
+
 	}
 }

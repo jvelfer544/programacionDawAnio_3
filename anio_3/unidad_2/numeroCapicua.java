@@ -18,7 +18,7 @@ public class numeroCapicua {
 		while(num > 0) {
 			ultimaCifra = num % 10;
 			invertido = (invertido * 10) + ultimaCifra;
-			
+
 			num /= 10;
 		}
 
