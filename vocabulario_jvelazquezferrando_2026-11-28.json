@@ -1,12 +1,142 @@
 [
   {
+    "en": "vat",
+    "es": "iva",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
+    "en": "subtotal",
+    "es": "subtotal, total parcial",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 0,
+      "wrong": 1
+    }
+  },
+  {
+    "en": "quantity",
+    "es": "cantidad",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
+    "en": "quality",
+    "es": "calidad",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
+    "en": "price per unit",
+    "es": "precio por unidad",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
+    "en": "price",
+    "es": "precio",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
+    "en": "payments",
+    "es": "pagos",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
+    "en": "payment date",
+    "es": "fecha de pago",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
+    "en": "out of strock",
+    "es": "agotado/a",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 0,
+      "wrong": 1
+    }
+  },
+  {
+    "en": "invoice",
+    "es": "factura",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 0,
+      "wrong": 1
+    }
+  },
+  {
+    "en": "goods",
+    "es": "articulos, productos",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 0,
+      "wrong": 1
+    }
+  },
+  {
+    "en": "give a discount",
+    "es": "ofrecer / hacer un descuento",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 0,
+      "wrong": 1
+    }
+  },
+  {
+    "en": "delivery date",
+    "es": "fecha de entrega",
+    "cat": "ordering",
+    "level": 0,
+    "stats": {
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  {
     "en": "several",
     "es": "varios",
     "cat": "general",
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -16,7 +146,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -26,17 +156,17 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
     "en": "arrow",
-    "es": "fecha",
+    "es": "flecha",
     "cat": "general",
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -46,7 +176,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -56,7 +186,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -65,7 +195,7 @@
     "cat": "general",
     "level": 0,
     "stats": {
-      "correct": 0,
+      "correct": 1,
       "wrong": 0
     }
   },
@@ -75,7 +205,7 @@
     "cat": "general",
     "level": 0,
     "stats": {
-      "correct": 0,
+      "correct": 1,
       "wrong": 0
     }
   },
@@ -86,7 +216,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -96,7 +226,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -106,7 +236,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -116,7 +246,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -126,7 +256,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -136,7 +266,7 @@
     "level": 0,
     "stats": {
       "correct": 1,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -146,7 +276,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -156,7 +286,7 @@
     "level": 0,
     "stats": {
       "correct": 1,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -166,7 +296,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -176,17 +306,17 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
-    "en": "itmes",
+    "en": "items",
     "es": "elementos",
     "cat": "programcación",
     "level": 0,
     "stats": {
       "correct": 1,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -195,7 +325,7 @@
     "cat": "programación",
     "level": 0,
     "stats": {
-      "correct": 1,
+      "correct": 2,
       "wrong": 0
     }
   },
@@ -206,7 +336,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -216,7 +346,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -226,7 +356,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -235,7 +365,7 @@
     "cat": "talking about skills",
     "level": 0,
     "stats": {
-      "correct": 3,
+      "correct": 4,
       "wrong": 1
     }
   },
@@ -246,7 +376,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -256,7 +386,7 @@
     "level": 0,
     "stats": {
       "correct": 4,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -266,7 +396,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -276,7 +406,7 @@
     "level": 0,
     "stats": {
       "correct": 3,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -285,7 +415,7 @@
     "cat": "jobs",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -296,7 +426,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -305,7 +435,7 @@
     "cat": "jobs",
     "level": 0,
     "stats": {
-      "correct": 2,
+      "correct": 3,
       "wrong": 2
     }
   },
@@ -315,7 +445,7 @@
     "cat": "jobs",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -325,7 +455,7 @@
     "cat": "jobs",
     "level": 0,
     "stats": {
-      "correct": 1,
+      "correct": 2,
       "wrong": 3
     }
   },
@@ -336,7 +466,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -345,7 +475,7 @@
     "cat": "jobs",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -355,7 +485,7 @@
     "cat": "jobs",
     "level": 0,
     "stats": {
-      "correct": 2,
+      "correct": 3,
       "wrong": 2
     }
   },
@@ -366,7 +496,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -376,7 +506,7 @@
     "level": 0,
     "stats": {
       "correct": 1,
-      "wrong": 3
+      "wrong": 4
     }
   },
   {
@@ -386,7 +516,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -396,7 +526,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 5
+      "wrong": 6
     }
   },
   {
@@ -406,7 +536,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -416,7 +546,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -426,7 +556,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -435,7 +565,7 @@
     "cat": "it",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -445,7 +575,7 @@
     "cat": "general",
     "level": 0,
     "stats": {
-      "correct": 3,
+      "correct": 4,
       "wrong": 1
     }
   },
@@ -455,7 +585,7 @@
     "cat": "it",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -465,7 +595,7 @@
     "cat": "it",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -476,7 +606,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -485,7 +615,7 @@
     "cat": "it",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -496,7 +626,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -505,7 +635,7 @@
     "cat": "business sectors",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -515,7 +645,7 @@
     "cat": "business sectors",
     "level": 0,
     "stats": {
-      "correct": 3,
+      "correct": 4,
       "wrong": 1
     }
   },
@@ -526,7 +656,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -536,7 +666,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -546,7 +676,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -555,7 +685,7 @@
     "cat": "business sectors",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -565,7 +695,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -576,7 +706,7 @@
     "level": 0,
     "stats": {
       "correct": 3,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -585,7 +715,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -595,7 +725,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -605,7 +735,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -615,7 +745,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -625,7 +755,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -636,7 +766,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -645,7 +775,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -655,7 +785,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -665,7 +795,7 @@
     "cat": "vocabulary",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -675,7 +805,7 @@
     "cat": "verbo",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -685,7 +815,7 @@
     "cat": "verbos",
     "level": 0,
     "stats": {
-      "correct": 3,
+      "correct": 4,
       "wrong": 1
     }
   },
@@ -695,7 +825,7 @@
     "cat": "verbos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -705,7 +835,7 @@
     "cat": "verbos",
     "level": 0,
     "stats": {
-      "correct": 3,
+      "correct": 4,
       "wrong": 1
     }
   },
@@ -716,7 +846,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -725,7 +855,7 @@
     "cat": "verbos",
     "level": 0,
     "stats": {
-      "correct": 2,
+      "correct": 3,
       "wrong": 2
     }
   },
@@ -735,7 +865,7 @@
     "cat": "verbos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -745,7 +875,7 @@
     "cat": "verbos",
     "level": 0,
     "stats": {
-      "correct": 2,
+      "correct": 3,
       "wrong": 2
     }
   },
@@ -756,7 +886,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -765,7 +895,7 @@
     "cat": "verbos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -776,7 +906,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -785,7 +915,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -795,7 +925,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 1
     }
   },
@@ -806,7 +936,7 @@
     "level": 0,
     "stats": {
       "correct": 4,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -816,7 +946,7 @@
     "level": 0,
     "stats": {
       "correct": 4,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -825,7 +955,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -835,7 +965,7 @@
     "cat": "general",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -846,7 +976,7 @@
     "level": 0,
     "stats": {
       "correct": 3,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -856,7 +986,7 @@
     "level": 0,
     "stats": {
       "correct": 3,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -866,7 +996,7 @@
     "level": 0,
     "stats": {
       "correct": 3,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -875,7 +1005,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -885,7 +1015,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 3,
+      "correct": 4,
       "wrong": 1
     }
   },
@@ -895,7 +1025,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -905,7 +1035,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -915,7 +1045,7 @@
     "cat": "adjetivos",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -926,7 +1056,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -936,7 +1066,7 @@
     "level": 0,
     "stats": {
       "correct": 1,
-      "wrong": 3
+      "wrong": 4
     }
   },
   {
@@ -946,7 +1076,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -956,7 +1086,7 @@
     "level": 0,
     "stats": {
       "correct": 3,
-      "wrong": 1
+      "wrong": 2
     }
   },
   {
@@ -966,7 +1096,7 @@
     "level": 0,
     "stats": {
       "correct": 1,
-      "wrong": 3
+      "wrong": 4
     }
   },
   {
@@ -975,7 +1105,7 @@
     "cat": "parts of computer",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -985,7 +1115,7 @@
     "cat": "parts of computer",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -995,7 +1125,7 @@
     "cat": "parts of computer",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -1006,7 +1136,7 @@
     "level": 0,
     "stats": {
       "correct": 2,
-      "wrong": 2
+      "wrong": 3
     }
   },
   {
@@ -1015,7 +1145,7 @@
     "cat": "parts of computer",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -1025,7 +1155,7 @@
     "cat": "parts of computer",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -1036,7 +1166,7 @@
     "level": 0,
     "stats": {
       "correct": 4,
-      "wrong": 0
+      "wrong": 1
     }
   },
   {
@@ -1046,7 +1176,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   },
   {
@@ -1055,7 +1185,7 @@
     "cat": "general",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -1065,7 +1195,7 @@
     "cat": "general",
     "level": 0,
     "stats": {
-      "correct": 4,
+      "correct": 5,
       "wrong": 0
     }
   },
@@ -1075,7 +1205,7 @@
     "cat": "general",
     "level": 0,
     "stats": {
-      "correct": 3,
+      "correct": 4,
       "wrong": 1
     }
   },
@@ -1086,7 +1216,7 @@
     "level": 0,
     "stats": {
       "correct": 0,
-      "wrong": 4
+      "wrong": 5
     }
   }
 ]
