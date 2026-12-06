@@ -1,21 +1,16 @@
 package anio_3.unidad_3;
 
-<<<<<<< HEAD
 import java.util.Scanner;
 
 import org.apache.commons.lang3.StringUtils;
 
-public class ValidadorFinanciero {
-=======
 import java.util.Locale;
-import java.util.Scanner;
 
 public class ValidadorFinanciero {
 // Descartar entradas nulas o en blanco y verificar formato
 // --- APARTADO C: Normalizar el importe solo en caso de ser válido ---
 // Convertir a numérico y redondear a 2 decimales usando Math.round
 // Formatear asegurando el punto decimal y 2 cifras. Usar el formato %.2f
->>>>>>> 83711896543bce326d0ef1d20d97a59555653723
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner(System.in);
 
@@ -25,11 +20,8 @@ public class ValidadorFinanciero {
 		System.out.println();
 		boolean validoFactura = false;
 		// Verificar formato, en caso positivo seguir, si no terminar programa
-<<<<<<< HEAD
 		String patron = "^[A-Z]{3}-([0-9]{4}-\\d{1,6})$";
-=======
->>>>>>> 83711896543bce326d0ef1d20d97a59555653723
-
+		
 		if (codigoFactura.matches("^[A-Z]{3}-(2[0-9]{3}-\\d{1,6})$")) {
 			validoFactura = true;
 
@@ -41,47 +33,6 @@ public class ValidadorFinanciero {
 		// --- APARTADO B: Validar importe monetario ---
 		String nuevaCadenaImporte = "";
 		float dosDecimales = 0;
-<<<<<<< HEAD
-		if (validoFactura) {
-			String patronImporte = "\\d+(\\.|\\,)?(\\d)*";
-
-			System.out.print("Introduce el importe monetario: ");
-			String importeEntrada = scanner.nextLine().trim();
-
-//			if(importeEntrada.matches("\\s+")){
-//				importeEntrada = importeEntrada.replace("\\s+", "");
-//			}
-			String cadenaNormal = "";
-			for (int i = 0; i < importeEntrada.length(); i++) {
-				char car = importeEntrada.charAt(i);
-				
-				if (car == ' ') {
-					
-				} else {
-					cadenaNormal += car;
-				}
-			}
-			
-			
-			if (cadenaNormal.isEmpty()) {
-				System.out.println("El importe no es correcto");
-			} else {
-				
-				if (cadenaNormal.matches(patronImporte)) {
-
-//					
-					nuevaCadenaImporte = cadenaNormal.replace(",", ".");
-					//nuevaCadenaImporte = importeEntrada.replace(" ", "");
-					
-					
-					dosDecimales = Float.parseFloat(nuevaCadenaImporte);
-					dosDecimales = Math.round(dosDecimales);
-
-					System.out.printf("%.2f", dosDecimales);
-
-				} else {
-					System.out.println("El número no es correcto");
-=======
 		
 		if (validoFactura) {
 			String patronImporte = "^(\\d+([.,]\\d{1,6})?)$";
@@ -110,7 +61,6 @@ public class ValidadorFinanciero {
 				} else {
 					System.out.println("El importe no es correcto");
 					
->>>>>>> 83711896543bce326d0ef1d20d97a59555653723
 				}
 
 			}
@@ -118,7 +68,6 @@ public class ValidadorFinanciero {
 
 		scanner.close();
 
-<<<<<<< HEAD
 		// Descartar entradas nulas o en blanco y verificar formato
 
 		// --- APARTADO C: Normalizar el importe solo en caso de ser válido ---
@@ -126,10 +75,6 @@ public class ValidadorFinanciero {
 		// Convertir a numérico y redondear a 2 decimales usando Math.round
 
 		// Formatear asegurando el punto decimal y 2 cifras. Usar el formato %.2f
-=======
-		
->>>>>>> 83711896543bce326d0ef1d20d97a59555653723
-
 	}
 
 }

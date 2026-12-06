@@ -2,7 +2,7 @@ package anio_3.unidad_3;
 
 import java.util.Scanner;
 
-import com.sun.tools.javac.util.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 
 public class tarea2PracticaEjer1_Sol_Profesor {
 
