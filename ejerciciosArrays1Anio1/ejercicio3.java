@@ -1,4 +1,4 @@
-package ejerciciosArrays1Anio2;
+package ejerciciosArrays1Anio1;
 
 import java.util.Iterator;
 
