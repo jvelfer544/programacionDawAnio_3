@@ -19,7 +19,12 @@ public class PruebasFechas {
 		System.out.println(hoy);
 		System.out.println(sdf.format(hoy));
 		System.out.println(sdf.format(hoyOtraVez));
+
+
+		Calendar fecha = UtilidadesFecha.returnCalendar(2026, 11, 10);
+		UtilidadesFecha.modificarFecha(fecha, "dia", -5);
+		SimpleDateFormat sfg = new SimpleDateFormat("dd/MM/yyyy");
+		System.out.println(sfg.format(fecha.getTime()));
 		
 	}
-
 }
