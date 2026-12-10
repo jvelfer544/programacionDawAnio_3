@@ -12,9 +12,45 @@
     <p>Gestión de préstamos de libros y materiales</p>
   </header>
 
+  <!-- Menú principal -->
+  <nav id="menu-principal" class="menu-principal">
+    <button class="boton-menu" data-seccion="seccion-alumno">Registrar Alumno</button>
+    <button class="boton-menu" data-seccion="seccion-catalogo">Catálogo</button>
+    <button class="boton-menu" data-seccion="seccion-prestamo">Registrar Préstamo</button>
+    <button class="boton-menu" data-seccion="seccion-devolucion">Registrar Devolución</button>
+    <button class="boton-menu" data-seccion="seccion-articulos">Crear Artículo</button>
+    <button class="boton-menu" data-seccion="seccion-historial">Historial de Prestamos</button>
+  </nav>
+
   <main>
+    <!-- Sección: Crear Artículo -->
+    <section id="seccion-articulos" class="seccion panel">
+      <h2>Crear Nuevo Artículo</h2>
+      <form id="articulo-form">
+        <div class="form-group">
+          <label>Tipo de Artículo</label>
+          <select id="articulo-tipo" required>
+            <option value="">Seleccione un tipo</option>
+            <option value="libro">Libro</option>
+            <option value="portatil">Portátil</option>
+            <option value="sala">Sala</option>
+            <option value="impresora-3d">Impresora 3D</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Nombre del Artículo</label>
+          <input type="text" id="articulo-nombre" required>
+        </div>
+        <div class="form-group">
+          <label>Código del Artículo</label>
+          <input type="text" id="articulo-codigo" required placeholder="Ej: LIB-003">
+        </div>
+        <button type="submit" class="btn-primary">Guardar Artículo</button>
+      </form>
+    </section>
+
     <!-- Sección: Registro de alumno -->
-    <section id="registrar-alumno" class="panel">
+    <section id="seccion-alumno" class="seccion panel">
       <h2>Registrar alumno para préstamo</h2>
       <form id="alumno-form">
         <div class="form-group">
@@ -38,7 +74,7 @@
     </section>
 
     <!-- Sección: Catálogo de artículos -->
-    <section id="catalogo" class="panel">
+    <section id="seccion-catalogo" class="seccion panel">
       <h2>Catálogo de artículos</h2>
       <div class="filtros">
         <input type="text" id="buscador" placeholder="Buscar por nombre...">
@@ -49,12 +85,18 @@
           <option value="sala">Sala</option>
           <option value="impresora-3d">Impresora 3D</option>
         </select>
+        <div style="margin-left:auto; display:flex; gap:0.5rem; align-items:center;">
+          <input type="file" id="csv-importador" accept=".csv" style="display:none;">
+          <button class="btn-secondary" style="background:#63b3e8; padding:0.5rem 1rem; border-radius:8px; font-size:0.8rem;" onclick="document.getElementById('csv-importador').click()">📥 Importar CSV</button>
+          <button class="btn-secondary" style="background:#a0aec0; padding:0.5rem 1rem; border-radius:8px; font-size:0.8rem;" onclick="exportarCSV()">📤 Exportar CSV</button>
+          <button class="btn-secondary" style="background:#63b3e8; padding:0.5rem 1rem; border-radius:8px; font-size:0.8rem;" onclick="descargarPlantillaCV()">📄 Plantilla CV</button>
+        </div>
       </div>
       <ul id="lista-articulos"></ul>
     </section>
 
     <!-- Sección: Registro de préstamo -->
-    <section id="registrar-prestamo" class="panel">
+    <section id="seccion-prestamo" class="seccion panel">
       <h2>Registrar nuevo préstamo</h2>
       <form id="prestamo-form">
         <div class="form-group">
@@ -79,7 +121,7 @@
     </section>
 
     <!-- Sección: Devoluciones -->
-    <section id="devoluciones" class="panel">
+    <section id="seccion-devolucion" class="seccion panel">
       <h2>Registro de devoluciones</h2>
       <form id="devolucion-form">
         <div class="form-group">
@@ -95,9 +137,9 @@
       </div>
     </section>
 
-    <!-- Sección: Historial -->
-    <section id="historial" class="panel">
-      <h2>Historial de préstamos por artículo</h2>
+    <!-- Sección: Historial de Prestamos -->
+    <section id="seccion-historial" class="seccion panel">
+      <h2>Historial de Prestamos</h2>
       <div id="historial-vacío" style="display:none;">
         <p>No hay préstamos registrados.</p>
       </div>

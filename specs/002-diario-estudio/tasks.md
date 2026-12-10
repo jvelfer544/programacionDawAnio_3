@@ -5,7 +5,7 @@
 - [ ] **T1. Crear `reservas.test.js` con esqueleto de tests** — RF: Todos (CUBIERTO)
   Hecho cuando: el archivo existe con `require` de las funciones y todos los tests fallan (red).
 
-- [ ] **T2. Implementar `verificarReservaDuplicada(usuarioId, libroId, reservas, listas)`** — RF: RF-10, CL-2, CL-3, CL-7
+- [x] **T2. Implementar `verificarReservaDuplicada(usuarioId, libroId, reservas, listas)`** — RF: RF-10, CL-2, CL-3, CL-7
   Hecho cuando: devuelve `{duplicado: false, motivo: ""}` sin reservas; `{duplicado: true, motivo: "ya tiene reserva"}` con reserva vigente; `{duplicado: true, motivo: "ya en lista de espera"}` con usuario en lista.
 
 - [ ] **T3. Implementar `crearReserva(usuarioId, libroId, tipo, reservas, listas)`** — RF: RF-8, RF-10, CL-1, CL-5, CL-19

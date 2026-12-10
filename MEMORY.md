@@ -89,7 +89,27 @@ Implementar T2: obtenerNivelIntensidad(conteo) con los umbrales clarificados.
 - 24 tareas en 4 fases (Fase 1: logica pura T1-T14, Fase 2: interfaz T15-T17, Fase 3: renderizado T18-T21, Fase 4: doc/verificacion T22-T24).
 - Todas pendientes; T1-T2 crearán esqueleto tests (rojo) y T24 los dejará verdes (lógica pura).
 
+## Fase SDD: 003-menu-biblioteca (Menú Principal de Biblioteca)
+
+### Spec creada (specs/003-menu-biblioteca/spec.md)
+- RF-1: Menú de navegación principal con 4 opciones.
+- RF-2: Acceso al registro de alumnos.
+- RF-3: Acceso al catálogo y registro de prestamos.
+- RF-4: Acceso al registro de devoluciones.
+- RNF-3: Interfaz usable en móvil y desktop.
+- CL-1 a CL-5 cubiertos.
+- Dudas abiertas: 3 marcadas [NECESITA ACLARACIÓN].
+
+### Plan creado y alineado (specs/003-menu-biblioteca/plan.md)
+- Modelo de datos: estructura {alumnos, articulos, prestamos, devoluciones} en localStorage.
+- 8 funciones puras: validarFechaHabil, validarHorario, calcularDiasRetraso, calcularMulta, buscarArticuloPorCodigo, buscarAlumnoPorDni, mostrarMensajeError, navegarA.
+- 15 tareas en 4 fases (Fase 1: lógica pura T1-T8, Fase 2: interfaz T9-T11, Fase 3: conexión T12-T13, Fase 4: doc/verificación T14-T15).
+- T1-T8 tests en rojo inicialmente, T9-T14 progreso hacia verde.
+
+### Tareas creadas y alineadas (specs/003-menu-biblioteca/tasks.md)
+- 15 tareas en 4 fases (Fase 1: lógica pura T1-T8, Fase 2: interfaz T9-T11, Fase 3: renderizado T12-T13, Fase 4: doc/verificación T14-T15).
+- Todas pendientes.
+
 ### Siguiente paso
-T1 completada: `reservas.test.js` creado con 21 tests esquletro, todos en rojo (FALTA IMPLEMENTAR). 
-Proximo: Implementar T2-T5 (funciones puras: verificarReservaDuplicada, crearReserva, unirAListaEspera, notificarDisponibilidad) para que los tests pasen a verde. Luego T6-T13 rimanining functions, y T14-T24 interfaz y documentación.
+Todas las modificaciones completadas: botones 5px más grandes con efecto elevar y cursor mano, nuevo menú "Historial de Prestamos", y sistema de import/export CSV en catálogo. 14/14 tests menu-biblioteca.test.js verdes. Proximo: Verificar funcionamiento completo en navegador (T9-T11) y actualizar AGENTS.md.
 

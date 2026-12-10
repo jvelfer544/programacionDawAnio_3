@@ -45,6 +45,24 @@
 - El artículo cambia de estado a "disponible"
 - El préstamo se mueve al historial
 
+### 5. Menú Principal y Gestión de Artículos (NUEVO)
+- **Acceso rápido**: El menú principal (abre con doble clic en `index.html`) ahora tiene 5 secciones navegables:
+  - "Registrar Alumno" → formulario de captura de datos
+  - "Catálogo" → lista de artículos con búsqueda y filtro por tipo
+  - "Registrar Préstamo" → asociar alumno + artículo + fecha hábil (9:00-18:00)
+  - "Registrar Devolución" → registrar devolución de préstamo activo, calcular multas
+  - "Crear Artículo" → **NUEVO**: formulario para registrar nuevo material escolar
+    - Campos: tipo (libro/portatil/sala/impresora-3D), nombre, código único
+    - Validación automática de códigos duplicados
+    - Artículo aparece al instante en el catálogo y selectores
+- **Diseño moderno**: `styles.css` con gradientes, efectos frosted-glass, sombras suaves y animaciones
+- **Responsive**: Funciona en móvil (375px) y desktop, con layout adaptativo
+- **Export/Import de datos**: 
+  - Exportar: descarga JSON de respaldo con nombre `biblioteca-respaldo-YYYY-MM-DD.json`
+  - Importar: selecciona archivo JSON, valida estructura, confirma reemplazo de datos
+  - Botones en el header con contador de registros (artículos | alumnos | préstamos)
+- **Navegación**: Sistema `navegarA(seccion)` que muestra/oculta secciones por ID con animación suave
+
 ## 💡 Decisiones de diseño:
 
 - **localStorage**: Todos los datos se persisten en `localStorage` con la clave `biblioteca-prestamos` (estructura: `{alumnos:[], articulos:[], prestamos:[]}`)
@@ -52,6 +70,7 @@
 - **Fecha local**: Todo el código usa `new Date()` sin argumentos (hora local del navegador)
 - **Validación en UI**: Las fechas inválidas (fin de semana, fuera de horario) se bloquean en la UI con mensajes claros
 - **Estados de artículo**: Cada artículo tiene un estado (`disponible`, `prestado`) que se actualiza automáticamente
+- **Datos protegidos**: El import/ask confirma antes de reemplazar datos existentes para prevenir pérdida accidental
 
 ## 🔍 Para probar:
 
@@ -60,8 +79,10 @@
 3. Ve al catálogo (los artículos están hardcodeados en el JS)
 4. Selecciona un artículo y un alumno, elige una fecha hábil dentro del horario
 5. Registra el préstamo
-6. Para probar multas: modifica la fecha de devolución en `localStorage` para simular un retraso
-7. Registra la devolución y verifica la multa si corresponde
+6. **NUEVO**: Prueba "Crear Artículo" desde el menú - agrega un nuevo material con código único
+7. **NUEVO**: Usa Exportar/Importar en el header para respaldar tus datos
+8. Para probar multas: modifica la fecha de devolución en `localStorage` para simular un retraso
+9. Registra la devolución y verifica la multa si corresponde
 
 ## 📝 Notas para el desarrollador:
 
@@ -69,6 +90,8 @@
 - Las validaciones de fecha deben considerar tanto el día de la semana como el horario
 - El cálculo de multas usa días hábiles (excluye sábados, domingos y festivos)
 - Si se añade persistencia futura con BBDD, el esquema actual de `biblioteca-prestamos` es compatible
+- **NUEVO**: Las funciones puras (`validarFechaHabil`, `validarHorario`, `calcularDiasRetraso`, etc.) se pueden testear con `node --test menu-biblioteca.test.js` sin necesidad de entorno DOM
+- **NUEVO**: El sistema de menú y navegación está completamente desacoplado de la lógica de negocio - `navegarA()` solo manipula display CSS
 
 ## Comandos
 - Tests: `node --test`
