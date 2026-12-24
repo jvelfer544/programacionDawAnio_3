@@ -41,4 +41,9 @@ public class UtilidadesFechas {
 			}
 			return diaSemana;
 		}
+
+		public static String formateaFecha(Date hoyNow, String string) {
+			// TODO Auto-generated method stub
+			return null;
+		}
 }
