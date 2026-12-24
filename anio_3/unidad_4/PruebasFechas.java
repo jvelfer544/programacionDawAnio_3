@@ -1,7 +1,10 @@
 package anio_3.unidad_4;
 
 import java.text.SimpleDateFormat;
+import java.util.Calendar;
 import java.util.Date;
+
+import anio_3.unidad_4.areaEnLaNube.Fecha;
 
 public class PruebasFechas {
 
@@ -19,7 +22,12 @@ public class PruebasFechas {
 		System.out.println(hoy);
 		System.out.println(sdf.format(hoy));
 		System.out.println(sdf.format(hoyOtraVez));
+
+
+//		Calendar fecha = UtilidadesFechas.returnCalendar(2026, 11, 10);
+//		UtilidadesFechas.modificarFecha(fecha, "dia", -5);
+		SimpleDateFormat sfg = new SimpleDateFormat("dd/MM/yyyy");
+		//System.out.println(sfg.format(Fecha.getTime()));
 		
 	}
-
 }
