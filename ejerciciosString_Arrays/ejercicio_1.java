@@ -43,8 +43,10 @@ public class ejercicio_1 {
 
 		// SEGUNDA FORMA:
 // Crea un objeto de la clase especial StringBuilder
+		
 		cadenaInvertida = new StringBuilder(cadena).reverse().toString();
-// .toString() usamos este comando final para volver a convertirlo en un texto normal (String) y poder guardarlo en tu variable.
+// .toString() usamos este comando final para volver a convertirlo en un texto normal (String) y 
+// poder guardarlo en tu variable.
 
 		if (cadenaInvertida.equals(cadena)) {
 			System.out.print("Si es palindromo");

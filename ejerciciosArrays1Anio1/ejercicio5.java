@@ -5,11 +5,11 @@ import java.util.Scanner;
 
 public class ejercicio5 {
 	/*
-	 * write a program that reads 15 numbers from the keyboard and stores them in a
-	 * array. Rotate the elements of the array one position to the right, that is,
-	 * the element at position 0 should move to position 1, the element at position
-	 * 1 to position 2, and so on. The number currently at the last position should
-	 * move to position 0. Finally, display the contents of the array.
+	 * Escribe un programa que lea 15 números por teclado y que los almacene en un
+	   array. Rota los elementos de ese array una posición a la derecha, es decir, el
+	   elemento de la posición 0 debe pasar a la posición 1, el de la 1 a la 2, etc. El
+	   número que se encuentra en la última posición debe pasar a la posición 0.
+	   Finalmente, muestra el contenido del array.
 	 */
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in);
@@ -36,7 +36,11 @@ public class ejercicio5 {
 		
 		numeros[0] = aux;
 		
-		System.out.println(Arrays.toString(numeros));
+		///System.out.println(Arrays.toString(numeros));
+		
+		for (int i = 0; i < numeros.length; i++) {
+			System.out.print(numeros[i] + " ");
+		}
 		input.close();
 	}
 }

@@ -5,10 +5,12 @@ import java.util.Scanner;
 
 public class ejercicio4 {
 	/*
-	 * Write a program that asks for 10 numbers via the keyboard and then displays
-	 * the entered numbers, with the words "maximum" and "minimum" appearing next to
-	 * the maximum and minimum values, respectively.
+	 * Escribe un programa que pida 10 números por teclado y que luego muestre los
+	 * números introducidos junto con las palabras “máximo” y “mínimo” al lado del
+	 * máximo y del mínimo respectivamente.
 	 */
+	
+	// AQUI NO LOS ESTOY ORDENANDO
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in);
 		int[] numeros = new int[10];
